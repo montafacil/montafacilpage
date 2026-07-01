@@ -1,0 +1,72 @@
+.pricing {
+  background: linear-gradient(135deg, rgba(10, 14, 39, 0.98) 0%, rgba(15, 20, 25, 0.98) 100%);
+}
+
+.pricing-card {
+  max-width: 500px;
+  margin: 0 auto;
+  background: linear-gradient(135deg, rgba(255, 184, 28, 0.1) 0%, rgba(0, 168, 232, 0.1) 100%);
+  border: 2px solid rgba(255, 184, 28, 0.2);
+  border-radius: 16px;
+  padding: 50px 40px;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(255, 184, 28, 0.1);
+}
+
+.pricing-header {
+  margin-bottom: 40px;
+}
+
+.pricing-header h3 {
+  color: white;
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.price {
+  font-size: 64px;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--primary-gold) 0%, #FFD700 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.pricing-body p {
+  color: #aaa;
+  font-size: 16px;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.pricing-features {
+  list-style: none;
+  margin-bottom: 40px;
+  text-align: left;
+}
+
+.pricing-features li {
+  color: #ccc;
+  font-size: 14px;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255, 184, 28, 0.1);
+  transition: color 0.3s ease;
+}
+
+.pricing-features li:hover {
+  color: var(--primary-gold);
+}
+
+.pricing-features li:last-child {
+  border-bottom: none;
+}
+
+@media (max-width: 768px) {
+  .pricing-card {
+    padding: 40px 20px;
+  }
+
+  .price {
+    font-size: 48px;
+  }
+}

@@ -1,0 +1,59 @@
+.cta {
+  background: linear-gradient(135deg, rgba(255, 184, 28, 0.15) 0%, rgba(0, 168, 232, 0.15) 100%);
+  border-top: 2px solid rgba(255, 184, 28, 0.3);
+  border-bottom: 2px solid rgba(255, 184, 28, 0.3);
+}
+
+.cta-content {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.cta-content h2 {
+  font-size: 48px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 20px;
+  background: linear-gradient(135deg, var(--primary-gold) 0%, white 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.cta-content p {
+  font-size: 20px;
+  color: #aaa;
+  margin-bottom: 40px;
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.cta-subtitle {
+  font-size: 14px;
+  color: #888;
+  margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+  .cta-content h2 {
+    font-size: 32px;
+  }
+
+  .cta-content p {
+    font-size: 16px;
+  }
+
+  .cta-buttons {
+    flex-direction: column;
+  }
+
+  .cta-buttons .btn {
+    width: 100%;
+  }
+}
